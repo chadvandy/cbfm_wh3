@@ -1,0 +1,34 @@
+key	faction	soldier_type	unit_variant	subculture	primary_colour_hex	secondary_colour_hex	tertiary_colour_hex
+#unit_variants_colours_tables;3;db/unit_variants_colours_tables/zzz_cbfm_brt_lord_hippogryph_colours							
+990000000001		officer	wh_main_brt_cha_lord_2		891012	262B88	000000
+990000000002		officer	wh_main_brt_cha_lord_2		1D4088	F3F3F3	000000
+990000000003		officer	wh_main_brt_cha_lord_2		EEC953	131313	000000
+990000000004		officer	wh_main_brt_cha_lord_2		23235F	D6AB4D	000000
+990000000005		officer	wh_main_brt_cha_lord_2		221D17	911412	000000
+990000000006		officer	wh_main_brt_cha_lord_2		242984	910F0F	000000
+990000000007		officer	wh_main_brt_cha_lord_2		FAFAFA	2A65CD	000000
+990000000008		officer	wh_main_brt_cha_lord_2		1E1E1E	F1F1F1	000000
+990000000009		officer	wh_main_brt_cha_lord_2		F5ECEC	8B0B0B	000000
+990000000010		officer	wh_main_brt_cha_lord_2		B41919	190E0E	000000
+990000000011		officer	wh_main_brt_cha_lord_2		251212	D6B240	000000
+990000000012		officer	wh_main_brt_cha_lord_2		841010	252A87	000000
+990000000013		officer	wh_main_brt_cha_lord_2		F1EFEF	DC7E4B	000000
+990000000014		officer	wh_main_brt_cha_lord_2		F4C12D	8E1A16	000000
+990000000015		officer	wh_main_brt_cha_lord_2		860E0C	F6EEEE	000000
+990000000016		officer	wh_main_brt_cha_lord_2		EFEFEF	242424	000000
+990000000017		autonomous_rider	wh_main_brt_cha_lord_2		891012	262B88	000000
+990000000018		autonomous_rider	wh_main_brt_cha_lord_2		1D4088	F3F3F3	000000
+990000000019		autonomous_rider	wh_main_brt_cha_lord_2		EEC953	131313	000000
+990000000020		autonomous_rider	wh_main_brt_cha_lord_2		23235F	D6AB4D	000000
+990000000021		autonomous_rider	wh_main_brt_cha_lord_2		221D17	911412	000000
+990000000022		autonomous_rider	wh_main_brt_cha_lord_2		242984	910F0F	000000
+990000000023		autonomous_rider	wh_main_brt_cha_lord_2		FAFAFA	2A65CD	000000
+990000000024		autonomous_rider	wh_main_brt_cha_lord_2		1E1E1E	F1F1F1	000000
+990000000025		autonomous_rider	wh_main_brt_cha_lord_2		F5ECEC	8B0B0B	000000
+990000000026		autonomous_rider	wh_main_brt_cha_lord_2		B41919	190E0E	000000
+990000000027		autonomous_rider	wh_main_brt_cha_lord_2		251212	D6B240	000000
+990000000028		autonomous_rider	wh_main_brt_cha_lord_2		841010	252A87	000000
+990000000029		autonomous_rider	wh_main_brt_cha_lord_2		F1EFEF	DC7E4B	000000
+990000000030		autonomous_rider	wh_main_brt_cha_lord_2		F4C12D	8E1A16	000000
+990000000031		autonomous_rider	wh_main_brt_cha_lord_2		860E0C	F6EEEE	000000
+990000000032		autonomous_rider	wh_main_brt_cha_lord_2		EFEFEF	242424	000000
