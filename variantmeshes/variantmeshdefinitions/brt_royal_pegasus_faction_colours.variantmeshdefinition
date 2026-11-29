@@ -1,0 +1,28 @@
+<VARIANT_MESH>
+	<SLOT name="body">
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hr1\brt\brt_royal_pegasus\brt_royal_pegasus_faction_colours_01.wsmodel">
+			<META_DATA>audio_armour_type:leather</META_DATA>
+			<META_DATA>audio_entity_type:wh_horse_pegasus</META_DATA>
+		</VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hr1\brt\brt_royal_pegasus\brt_royal_pegasus_faction_colours_02.wsmodel">
+			<META_DATA>audio_armour_type:leather</META_DATA>
+			<META_DATA>audio_entity_type:wh_horse_pegasus</META_DATA>
+		</VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hr1\brt\brt_royal_pegasus\brt_royal_pegasus_faction_colours_03.wsmodel">
+			<META_DATA>audio_armour_type:leather</META_DATA>
+			<META_DATA>audio_entity_type:wh_horse_pegasus</META_DATA>
+		</VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hr1\brt\brt_royal_pegasus\brt_royal_pegasus_faction_colours_04.wsmodel">
+			<META_DATA>audio_armour_type:leather</META_DATA>
+			<META_DATA>audio_entity_type:wh_horse_pegasus</META_DATA>
+		</VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hr1\brt\brt_royal_pegasus\brt_royal_pegasus_faction_colours_05.wsmodel">
+			<META_DATA>audio_entity_type:wh_horse_pegasus</META_DATA>
+			<META_DATA>audio_armour_type:leather</META_DATA>
+		</VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hr1\brt\brt_royal_pegasus\brt_royal_pegasus_faction_colours_06.wsmodel">
+			<META_DATA>audio_armour_type:leather</META_DATA>
+			<META_DATA>audio_entity_type:wh_horse_pegasus</META_DATA>
+		</VARIANT_MESH>
+	</SLOT>
+</VARIANT_MESH>
