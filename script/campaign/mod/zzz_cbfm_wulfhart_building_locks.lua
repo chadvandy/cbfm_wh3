@@ -9,6 +9,39 @@ local acclaim_resource_factors = {
 }
 local acclaim_lock = false
 
+-- BEGIN CBFM FIX
+-- Row i + 1 of wulfhart_buildings_to_unlock is unlocked at acclaim_thresholds[i]. Lock or unlock each building
+-- based on the current Acclaim value.
+function sync_wulfhart_building_locks(acclaim_value)
+	local required_acclaim = {}
+	
+	for tier = 2, #wulfhart_buildings_to_unlock do
+		local threshold = acclaim_thresholds[tier - 1]
+		
+		if threshold then
+			for _, building in ipairs(wulfhart_buildings_to_unlock[tier]) do
+				required_acclaim[building] = math.max(required_acclaim[building] or 0, threshold)
+			end
+		end
+	end
+	
+	-- A building in the lock list with no unlock row would otherwise never unlock, so treat it as a max Acclaim reward
+	for _, building in ipairs(wulfhart_buildings_to_lock) do
+		if not required_acclaim[building] then
+			required_acclaim[building] = acclaim_thresholds[#acclaim_thresholds]
+		end
+	end
+	
+	for building, threshold in pairs(required_acclaim) do
+		if acclaim_value >= threshold then
+			cm:remove_event_restricted_building_record_for_faction(building, wulfhart_faction)
+		else
+			cm:add_event_restricted_building_record_for_faction(building, wulfhart_faction, "wulfhart_building_lock")
+		end
+	end
+end
+-- END CBFM FIX
+
 function update_acclaim_bar(factor)
 	local faction = cm:get_faction(wulfhart_faction)
 	
@@ -21,33 +54,18 @@ function update_acclaim_bar(factor)
 	local current_acclaim_value = faction:pooled_resource_manager():resource(acclaim_resource_key):value()
 	
 	-- BEGIN CBFM FIX
-	local function lock_wulfhart_buildings(index)
-		-- index == 0 is only used to set up initial locks for Wulfhart
-		if index == 0 then
-			for i = 1, #wulfhart_buildings_to_lock do
-				cm:add_event_restricted_building_record_for_faction(wulfhart_buildings_to_lock[i], wulfhart_faction, "wulfhart_building_lock")
-			end
-		else
-			for i = 1, #wulfhart_buildings_to_unlock[index] do -- Instead of using "wulfhart_buildings_to_lock" array here, which was getting mismatched, we are reusing ehe same table used for unlocking, "wulfhart_buildings_to_unlock"
-				cm:add_event_restricted_building_record_for_faction(wulfhart_buildings_to_unlock[index][i], wulfhart_faction, "wulfhart_building_lock")
-			end
-		end
-	end
-	
 	-- trigger an event reminding about progression reward
 	for i = 1, #acclaim_thresholds do
 		if previous_acclaim_value < acclaim_thresholds[i] and current_acclaim_value >= acclaim_thresholds[i] then
 			cm:trigger_incident(wulfhart_faction, "wh2_dlc13_emp_wulfhart_progress_level_increase", true)
-			
-			for j = 1, #wulfhart_buildings_to_unlock[i + 1] do
-				cm:remove_event_restricted_building_record_for_faction(wulfhart_buildings_to_unlock[i + 1][j], wulfhart_faction)
-			end
-		elseif previous_acclaim_value >= acclaim_thresholds[i] and current_acclaim_value < acclaim_thresholds[i] then
-			lock_wulfhart_buildings(i + 1)
-		elseif current_acclaim_value < acclaim_thresholds[1] then -- CBFM note: This is only needed to set up the initial locks
-			lock_wulfhart_buildings(0) -- CBFM note: Changing this to 0 to indicate to our modified function that we just want to lock everything to get to the initial state
 		end
 	end
+	
+	-- CBFM note: Locks used to be added/removed only when Acclaim crossed a threshold. A building locked by mistake
+	-- (e.g. by the vanilla re-lock bug before this fix) then stayed locked forever, even at 100 Acclaim where Acclaim
+	-- stops changing. Instead, set every lock from the current Acclaim value each time this runs. This function runs
+	-- on every load (first tick) and every turn, so saves that are already stuck get repaired automatically.
+	sync_wulfhart_building_locks(current_acclaim_value)
 	-- END CBFM FIX
 	
 	update_imperial_reinforcements_strength()
