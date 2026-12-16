@@ -1,0 +1,5 @@
+unit_caste	unit_category	unit_class	unit_record	unit_set	exclude
+#unit_set_to_unit_junctions_tables;1;db/unit_set_to_unit_junctions_tables/zzz_cbfm_aquatics_unit_set					
+			wh3_dlc27_hef_inf_oceanids	wh3_dlc27_hef_aquatic_units	false
+			wh3_dlc27_hef_mon_merwyrm_ror	wh3_dlc27_hef_aquatic_units	false
+			wh3_dlc27_hef_mon_sea_elemental	wh3_dlc27_hef_aquatic_units	false
