@@ -1,0 +1,4 @@
+key	image_path	localised_description	localised_name	unlocked_at_rank	is_background_skill	is_female_only_background_skill	is_male_only_background_skill	background_weighting	influence_cost
+#character_skills_tables;5;db/character_skills_tables/zzz_cbfm_verminlord_skill_scope_fix									
+cbfm_dlc29_skill_skv_skreech_verminking_unit_buff_lord_1	wh2_main_unit_abilities_concealment_bombs.png	"Sneakier than thou" has ever been Clan Eshin's way, to great effect across the Under-Empire and beyond.	Black-Clad Killers	13	false	false	false	0.0000	0
+cbfm_dlc29_skill_skv_skreech_verminking_unit_buff_lord_6	character_magic.png	The walls separating the mortal world from the Realm of Ruin are gossamer-thin; when Verminlords cross over, Chaos come with them.	Prophets of the Great Horned Rat	13	false	false	false	0.0000	0
