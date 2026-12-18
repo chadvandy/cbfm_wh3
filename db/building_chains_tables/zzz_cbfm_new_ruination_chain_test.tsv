@@ -1,0 +1,3 @@
+key	tech_category_tab	tech_category_position	chain_category	in_encyclopedia	building_superchain	optional_tier_icon	optional_sort_order	optional_required_horde_commander	can_be_dismantled	is_foreign_slot_chain
+#building_chains_tables;10;db/building_chains_tables/zzz_cbfm_new_ruination_chain_test										
+wh_dlc03_horde_beastmen_weapons_2			money	true	wh_dlc03_sch_horde_beastmen_ruination		9		true	false

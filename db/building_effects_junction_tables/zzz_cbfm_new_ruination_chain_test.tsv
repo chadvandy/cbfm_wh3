@@ -1,0 +1,7 @@
+building	effect	context_requirement	effect_scope	value	value_damaged	value_ruined
+#building_effects_junction_tables;0;db/building_effects_junction_tables/zzz_cbfm_new_ruination_chain_test						
+wh_dlc03_horde_beastmen_weapons_1_2	wh2_dlc17_effect_ability_enabled_vile_entropy		force_to_force_own	5.0000	5.0000	0.0000
+wh_dlc03_horde_beastmen_weapons_1_2	wh3_main_effect_corruption_chaos_buildings		force_to_character_own_provincetext	2.0000	2.0000	0.0000
+wh_dlc03_horde_beastmen_weapons_2_2	wh2_dlc17_effect_ability_enabled_vile_entropy		force_to_force_own	1.0000	1.0000	0.0000
+wh_dlc03_horde_beastmen_weapons_2_2	wh2_dlc17_effect_ability_num_uses_vile_entropy		force_to_force_own	2.0000	1.0000	0.0000
+wh_dlc03_horde_beastmen_weapons_2_2	wh3_main_effect_corruption_chaos_buildings		force_to_character_own_provincetext	5.0000	3.0000	0.0000

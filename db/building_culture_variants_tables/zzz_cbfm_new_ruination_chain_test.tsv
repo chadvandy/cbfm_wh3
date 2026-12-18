@@ -1,0 +1,4 @@
+building	culture	subculture	faction	description	icon	disables	short_description	display_tooltip	building_frame_override
+#building_culture_variants_tables;5;db/building_culture_variants_tables/zzz_cbfm_new_ruination_chain_test									
+wh_dlc03_horde_beastmen_weapons_1_2	wh_dlc03_bst_beastmen			wh_main_PLACEHOLDER	beastmen_ruination	false	wh_dlc03_horde_beastmen_ruination_1	true	
+wh_dlc03_horde_beastmen_weapons_2_2	wh_dlc03_bst_beastmen			wh_main_PLACEHOLDER	beastmen_ruination	false	wh_dlc03_horde_beastmen_ruination_2	true	
