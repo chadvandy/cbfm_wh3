@@ -118,6 +118,6 @@ local function mnd_handmaiden_limbo_listeners()
 end
 
 -- Game state initialization (loading a game).
-cm:add_post_first_tick_callback(function() mnd_handmaiden_limbo_apply_bundle() end)
+cm:add_post_first_tick_callback(mnd_handmaiden_limbo_apply_bundle)
 -- Listeners for ongoing events (forming new covens, evacuating existing covens).
-cm:add_post_first_tick_callback(function() mnd_handmaiden_limbo_listeners() end)
+cm:add_post_first_tick_callback(mnd_handmaiden_limbo_listeners)
