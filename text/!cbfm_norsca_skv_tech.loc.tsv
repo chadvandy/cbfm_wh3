@@ -1,0 +1,3 @@
+key	text	tooltip
+#Loc;1;text/!cbfm_norsca_skv_tech.loc		
+technology_script_lock_reasons_lock_reason_wh_dlc08_tech_nor_nw_08	[[col:red]]Win %d battles against Skavens.[[/col]]\\n[[col:yellow]]Current amount: %d[[/col]]\\n[[col:red]]Or occupy Skavenblight.[[/col]]	false
